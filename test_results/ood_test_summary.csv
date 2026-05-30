@@ -1,0 +1,6 @@
+video,total_frames,processing_time_sec,fps,total_detections,fire_detections,smoke_detections,frames_with_fire,frames_with_smoke,fire_frame_pct,smoke_frame_pct,avg_fire_confidence,avg_smoke_confidence
+4K_Footage_Zoom_Out_Aerial_Drone_View_Of_Forest_Fire_Controlled_Burn_With_Smoke_On_Farm_480P.mp4,500,23.63,21.16,2297,1797,500,494,420,98.8,84.0,0.5008,0.4499
+CYPRUS_WILDFIRE_Massive_Forest_Fire_Filmed_by_Drone_Documentary_Footage_720P.mp4,3673,150.01,24.49,15230,11068,4162,2947,3427,80.23,93.3,0.5195,0.6158
+Drone_footage_of_Forest_fire_in_Teifi_valley_480P.mp4,3222,100.22,32.15,4539,0,4539,0,3222,0.0,100.0,0,0.5482
+Drone_video_of_Forest_Fires_in_Chiang_Mai_720P.mp4,1920,67.01,28.65,3445,3053,392,1347,392,70.16,20.42,0.4486,0.569
+Nighttime_Wildfire_Drone_Footage_480P.mp4,10848,370.66,29.27,49547,42331,7216,6825,5385,62.91,49.64,0.5088,0.4983
